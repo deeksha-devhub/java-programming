@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="d4217563-fa0f-475f-b2b6-407c460eecc6" name="Changes" comment="" />
+    <list default="true" id="d4217563-fa0f-475f-b2b6-407c460eecc6" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -13,6 +15,9 @@
         <option value="Class" />
       </list>
     </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="ProblemsViewState">
     <option name="selectedTabId" value="CurrentFile" />
@@ -26,51 +31,54 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.AccountMain.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Anim.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CheckedUnchecked.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Constructors.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Customer.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DaemonTest.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Demo.executor&quot;: &quot;Run&quot;,
-    &quot;Application.InterPeocess.executor&quot;: &quot;Run&quot;,
-    &quot;Application.InterProcess.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Mobile.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MultipleCatch.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MyRunnable.executor&quot;: &quot;Run&quot;,
-    &quot;Application.NestedInnerClass.executor&quot;: &quot;Run&quot;,
-    &quot;Application.NestedTryCatch.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Outer2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.PrinterDemo.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Shapes.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Static.executor&quot;: &quot;Run&quot;,
-    &quot;Application.StaticDemo.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Synchronization.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Test.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Test2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Test3.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TicMain.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TicketMain.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TryCatch.executor&quot;: &quot;Run&quot;,
-    &quot;Application.kfc.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/deeks/Deeksha-Career/OOP-java&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/deeks/Deeksha-Career/OOP-java/src/Main.java&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.AccountMain.executor": "Run",
+    "Application.Anim.executor": "Run",
+    "Application.CheckedUnchecked.executor": "Run",
+    "Application.Constructors.executor": "Run",
+    "Application.Customer.executor": "Run",
+    "Application.DaemonTest.executor": "Run",
+    "Application.Demo.executor": "Run",
+    "Application.FileExample.executor": "Run",
+    "Application.InterPeocess.executor": "Run",
+    "Application.InterProcess.executor": "Run",
+    "Application.Main.executor": "Run",
+    "Application.Mobile.executor": "Run",
+    "Application.MultipleCatch.executor": "Run",
+    "Application.MyRunnable.executor": "Run",
+    "Application.NestedInnerClass.executor": "Run",
+    "Application.NestedTryCatch.executor": "Run",
+    "Application.Outer2.executor": "Run",
+    "Application.PrinterDemo.executor": "Run",
+    "Application.Shapes.executor": "Run",
+    "Application.Static.executor": "Run",
+    "Application.StaticDemo.executor": "Run",
+    "Application.Synchronization.executor": "Run",
+    "Application.Test.executor": "Run",
+    "Application.Test2.executor": "Run",
+    "Application.Test3.executor": "Run",
+    "Application.TicMain.executor": "Run",
+    "Application.TicketMain.executor": "Run",
+    "Application.TryCatch.executor": "Run",
+    "Application.kfc.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/deeks/Deeksha-Career/OOP-java",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/deeks/Deeksha-Career/OOP-java/src/Main.java",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "preferences.lookFeel"
   }
-}</component>
-  <component name="RunManager" selected="Application.Anim">
+}]]></component>
+  <component name="RunManager">
     <configuration name="Anim" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="abstract_class.Anim" />
       <module name="OOP-java" />
