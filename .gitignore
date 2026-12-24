@@ -1,3 +1,14 @@
+# IntelliJ IDEA
 .idea/
-out/
+*.iml
+
+# Compiled Java files
 *.class
+out/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Nested project copy
+/OOP-java/
